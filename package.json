@@ -1,0 +1,12 @@
+{
+  "name": "kalshi-proxy",
+  "version": "1.0.0",
+  "description": "Kalshi API proxy - bypasses Vercel IP block for Farvis",
+  "main": "proxy.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node proxy.js"
+  }
+}
